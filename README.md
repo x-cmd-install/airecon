@@ -37,22 +37,22 @@ Total: **106,424** lines of code across **332** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 1,102 · **Forks**: 177 · **Open issues**: 33 · **Contributors**: 4
+- **Stars**: 1,103 · **Forks**: 178 · **Open issues**: 34 · **Contributors**: 4
 
 ## Totals (cumulative)
 
-- **Releases**: 3 · **Merged PRs**: 94 · **Open PRs**: 1 · **Closed issues**: 27 · **Open issues**: 6 · **Commits**: 353
+- **Releases**: 3 · **Merged PRs**: 94 · **Open PRs**: 2 · **Closed issues**: 27 · **Open issues**: 7 · **Commits**: 353
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-03 | 0 | 0 | 1 | 0 | 1 | 6 |
-| last60d | 2026-10-04 | 0 | 4 | 1 | 1 | 4 | 10 |
-| 90d | 2026-09-04 | 0 | 4 | 1 | 1 | 4 | 15 |
-| last180d | 2026-06-06 | 0 | 5 | 1 | 1 | 4 | 23 |
-| 360d | 2025-12-08 | 3 | 94 | 1 | 27 | 6 | 261 |
-| last720d | 2024-12-13 | 3 | 94 | 1 | 27 | 6 | 353 |
+| 30d | 2026-11-04 | 0 | 0 | 2 | 0 | 2 | 6 |
+| last60d | 2026-10-05 | 0 | 4 | 2 | 1 | 5 | 10 |
+| 90d | 2026-09-05 | 0 | 4 | 2 | 1 | 5 | 15 |
+| last180d | 2026-06-07 | 0 | 5 | 2 | 1 | 5 | 23 |
+| 360d | 2025-12-09 | 3 | 94 | 2 | 27 | 7 | 261 |
+| last720d | 2024-12-14 | 3 | 94 | 2 | 27 | 7 | 353 |
 
 ## Release assets
 
@@ -69,4 +69,4 @@ Install metadata for airecon lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261203.yml` · 2026-12-03T00:36:31Z._
+_Snapshot: `data/card/261204.yml` · 2026-12-04T02:20:27Z._
