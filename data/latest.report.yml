@@ -7,7 +7,7 @@ about:
   latestVersion: "0.1.7-beta"
   latestRelease: "0.1.7-beta"
   latestPrerelease: ""
-  collectedAt: 2027-01-01T07:45:48Z
+  collectedAt: 2027-01-02T07:17:30Z
 timeline:
   created: 2026-03-05
   lastCommit: 2026-11-12
@@ -15,9 +15,9 @@ timeline:
   lastRelease: 2026-04-03
   lastPrerelease: 
 popularity:
-  star: 1196
+  star: 1201
   watcher: 11
-  fork: 198
+  fork: 200
   release: 3
   contributor: 4
   pullRequest: 100
@@ -30,15 +30,15 @@ language:
 totalBytes: 4136868
 recent:
   last30d:
-    since: 2026-12-02
+    since: 2026-12-03
     release: 0
     mergedPR: 0
-    openPR: 1
+    openPR: 0
     closedIssue: 0
-    openIssue: 3
+    openIssue: 2
     commit: 0
   last60d:
-    since: 2026-11-02
+    since: 2026-11-03
     release: 0
     mergedPR: 0
     openPR: 2
@@ -46,7 +46,7 @@ recent:
     openIssue: 4
     commit: 6
   last90d:
-    since: 2026-10-03
+    since: 2026-10-04
     release: 0
     mergedPR: 4
     openPR: 2
@@ -54,7 +54,7 @@ recent:
     openIssue: 7
     commit: 13
   last180d:
-    since: 2026-07-05
+    since: 2026-07-06
     release: 0
     mergedPR: 4
     openPR: 2
@@ -62,7 +62,7 @@ recent:
     openIssue: 7
     commit: 15
   last360d:
-    since: 2026-01-06
+    since: 2026-01-07
     release: 3
     mergedPR: 94
     openPR: 2
@@ -70,7 +70,7 @@ recent:
     openIssue: 9
     commit: 261
   last720d:
-    since: 2025-01-11
+    since: 2025-01-12
     release: 3
     mergedPR: 94
     openPR: 2
@@ -86,7 +86,7 @@ total:
   commit: 353
 ---
 path: /home/runner/.x-repo/github.com/pikpikcu/airecon
-collectedAt: 2027-01-01T07:45:49Z
+collectedAt: 2027-01-02T07:17:31Z
 loc:
   Python:
     code: 91686
